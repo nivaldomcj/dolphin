@@ -9,7 +9,7 @@ _The screenshot shows the demo board from `bun run seed:demo`. Every task in it 
 
 ## Run
 
-Needs Bun 1.4.4 or later: `bun run typecheck` calls `bun check`, which older Bun versions do not have.
+Needs Bun 1.5 or later, the version CI runs and the types describe. Older versions are not tested.
 
 ```sh
 bun install                        # also installs the git hooks (see "Keep work names out of git")
